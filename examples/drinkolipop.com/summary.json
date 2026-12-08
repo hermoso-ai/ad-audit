@@ -1,0 +1,789 @@
+{
+  "audit_date": "2026-12-08",
+  "ads": 225,
+  "brands": [
+    {
+      "brand": "OLIPOP",
+      "own": true,
+      "ads": 62,
+      "active": 0,
+      "with_dates": 62,
+      "median_days": 38.0,
+      "proven_60_plus": 26,
+      "long_runners_180_plus": 0,
+      "formats": {
+        "video": 39,
+        "image": 23
+      },
+      "median_video_seconds": 15,
+      "top_angles": [
+        "taste-sensory",
+        "health-ingredients",
+        "seasonal-gift"
+      ],
+      "most_reused_caption": "Deliciously refreshing with high fiber...",
+      "most_reused_caption_ads": 2,
+      "launch_batches": [
+        {
+          "from": "2026-04-28",
+          "to": "2026-05-01",
+          "ads": 24
+        },
+        {
+          "from": "2026-05-15",
+          "to": "2026-05-15",
+          "ads": 3
+        },
+        {
+          "from": "2026-05-20",
+          "to": "2026-05-23",
+          "ads": 4
+        },
+        {
+          "from": "2026-06-02",
+          "to": "2026-06-02",
+          "ads": 9
+        },
+        {
+          "from": "2026-06-17",
+          "to": "2026-06-18",
+          "ads": 8
+        },
+        {
+          "from": "2026-06-30",
+          "to": "2026-06-30",
+          "ads": 3
+        },
+        {
+          "from": "2026-07-31",
+          "to": "2026-07-31",
+          "ads": 5
+        }
+      ],
+      "best_ad_rank": 46
+    },
+    {
+      "brand": "Zevia",
+      "own": false,
+      "ads": 67,
+      "active": 66,
+      "with_dates": 67,
+      "median_days": 97,
+      "proven_60_plus": 49,
+      "long_runners_180_plus": 0,
+      "formats": {
+        "image": 34,
+        "video": 32,
+        "carousel": 1
+      },
+      "median_video_seconds": 15.0,
+      "top_angles": [
+        "health-ingredients",
+        "taste-sensory",
+        "new-product"
+      ],
+      "most_reused_caption": "Unsugarcoated.",
+      "most_reused_caption_ads": 8,
+      "launch_batches": [
+        {
+          "from": "2026-06-26",
+          "to": "2026-06-28",
+          "ads": 4
+        },
+        {
+          "from": "2026-06-30",
+          "to": "2026-07-02",
+          "ads": 11
+        },
+        {
+          "from": "2026-08-05",
+          "to": "2026-08-05",
+          "ads": 10
+        },
+        {
+          "from": "2026-08-21",
+          "to": "2026-08-21",
+          "ads": 4
+        },
+        {
+          "from": "2026-09-01",
+          "to": "2026-09-02",
+          "ads": 6
+        },
+        {
+          "from": "2026-10-08",
+          "to": "2026-10-08",
+          "ads": 13
+        },
+        {
+          "from": "2026-10-21",
+          "to": "2026-10-22",
+          "ads": 6
+        },
+        {
+          "from": "2026-11-10",
+          "to": "2026-11-10",
+          "ads": 4
+        },
+        {
+          "from": "2026-12-02",
+          "to": "2026-12-04",
+          "ads": 3
+        }
+      ],
+      "best_ad_rank": 4
+    },
+    {
+      "brand": "Liquid Death",
+      "own": false,
+      "ads": 10,
+      "active": 5,
+      "with_dates": 10,
+      "median_days": 92.5,
+      "proven_60_plus": 6,
+      "long_runners_180_plus": 1,
+      "formats": {
+        "video": 5,
+        "image": 4,
+        "carousel": 1
+      },
+      "median_video_seconds": 30,
+      "top_angles": [
+        "sustainability",
+        "deal-promo",
+        "identity-community"
+      ],
+      "most_reused_caption": "We are giving away a killer house with the ultimate luxury: Liquid Death pouring out of every faucet.",
+      "most_reused_caption_ads": 2,
+      "launch_batches": [],
+      "best_ad_rank": 1
+    },
+    {
+      "brand": "Spindrift",
+      "own": false,
+      "ads": 24,
+      "active": 24,
+      "with_dates": 24,
+      "median_days": 68.0,
+      "proven_60_plus": 15,
+      "long_runners_180_plus": 3,
+      "formats": {
+        "video": 14,
+        "image": 10
+      },
+      "median_video_seconds": 22.5,
+      "top_angles": [
+        "seasonal-gift",
+        "new-product",
+        "creator-ugc"
+      ],
+      "most_reused_caption": "Celebrate cranberry harvest in every sip.",
+      "most_reused_caption_ads": 2,
+      "launch_batches": [
+        {
+          "from": "2026-10-01",
+          "to": "2026-10-01",
+          "ads": 12
+        },
+        {
+          "from": "2026-10-23",
+          "to": "2026-10-23",
+          "ads": 3
+        },
+        {
+          "from": "2026-12-03",
+          "to": "2026-12-04",
+          "ads": 4
+        }
+      ],
+      "best_ad_rank": 11
+    },
+    {
+      "brand": "Poppi",
+      "own": false,
+      "ads": 31,
+      "active": 22,
+      "with_dates": 31,
+      "median_days": 29,
+      "proven_60_plus": 12,
+      "long_runners_180_plus": 1,
+      "formats": {
+        "video": 24,
+        "image": 7
+      },
+      "median_video_seconds": 23.5,
+      "top_angles": [
+        "taste-sensory",
+        "creator-ugc",
+        "seasonal-gift"
+      ],
+      "most_reused_caption": "Mouthwatering soda flavors with 5g sugar, ingredients you can love and prebiotics.",
+      "most_reused_caption_ads": 5,
+      "launch_batches": [
+        {
+          "from": "2026-07-23",
+          "to": "2026-07-24",
+          "ads": 3
+        },
+        {
+          "from": "2026-08-07",
+          "to": "2026-08-07",
+          "ads": 3
+        },
+        {
+          "from": "2026-09-28",
+          "to": "2026-09-29",
+          "ads": 9
+        },
+        {
+          "from": "2026-11-03",
+          "to": "2026-11-03",
+          "ads": 3
+        },
+        {
+          "from": "2026-11-09",
+          "to": "2026-11-09",
+          "ads": 6
+        }
+      ],
+      "best_ad_rank": 2
+    },
+    {
+      "brand": "Culture Pop",
+      "own": false,
+      "ads": 18,
+      "active": 2,
+      "with_dates": 18,
+      "median_days": 14.5,
+      "proven_60_plus": 1,
+      "long_runners_180_plus": 0,
+      "formats": {
+        "video": 16,
+        "image": 2
+      },
+      "median_video_seconds": 28.5,
+      "top_angles": [
+        "comparison",
+        "health-ingredients",
+        "deal-promo"
+      ],
+      "most_reused_caption": "NOAH KAHAN TICKET GIVEAWAY!",
+      "most_reused_caption_ads": 3,
+      "launch_batches": [
+        {
+          "from": "2026-05-19",
+          "to": "2026-05-22",
+          "ads": 4
+        },
+        {
+          "from": "2026-06-15",
+          "to": "2026-06-18",
+          "ads": 3
+        }
+      ],
+      "best_ad_rank": 68
+    },
+    {
+      "brand": "Bloom",
+      "own": false,
+      "ads": 1,
+      "active": 1,
+      "with_dates": 1,
+      "median_days": 7,
+      "proven_60_plus": 0,
+      "long_runners_180_plus": 0,
+      "formats": {
+        "image": 1
+      },
+      "median_video_seconds": null,
+      "top_angles": [
+        "new-product"
+      ],
+      "most_reused_caption": "",
+      "most_reused_caption_ads": 0,
+      "launch_batches": [],
+      "best_ad_rank": 185
+    },
+    {
+      "brand": "Health-Ade",
+      "own": false,
+      "ads": 12,
+      "active": 12,
+      "with_dates": 12,
+      "median_days": 4.0,
+      "proven_60_plus": 2,
+      "long_runners_180_plus": 2,
+      "formats": {
+        "video": 9,
+        "image": 3
+      },
+      "median_video_seconds": 23,
+      "top_angles": [
+        "health-ingredients",
+        "problem-pain",
+        "taste-sensory"
+      ],
+      "most_reused_caption": "Gut got ya down?",
+      "most_reused_caption_ads": 7,
+      "launch_batches": [
+        {
+          "from": "2026-12-04",
+          "to": "2026-12-04",
+          "ads": 9
+        }
+      ],
+      "best_ad_rank": 10
+    }
+  ],
+  "angles": [
+    {
+      "angle": "health-ingredients",
+      "competitor_ads": 81,
+      "competitor_brands": [
+        "Culture Pop",
+        "Health-Ade",
+        "Liquid Death",
+        "Poppi",
+        "Spindrift",
+        "Zevia"
+      ],
+      "proven_competitor_ads": 55,
+      "proven_brands": [
+        "Health-Ade",
+        "Liquid Death",
+        "Poppi",
+        "Spindrift",
+        "Zevia"
+      ],
+      "proven_ad_days": 7540,
+      "own_ads": 20,
+      "paid_for": true
+    },
+    {
+      "angle": "taste-sensory",
+      "competitor_ads": 64,
+      "competitor_brands": [
+        "Culture Pop",
+        "Health-Ade",
+        "Poppi",
+        "Spindrift",
+        "Zevia"
+      ],
+      "proven_competitor_ads": 52,
+      "proven_brands": [
+        "Health-Ade",
+        "Poppi",
+        "Spindrift",
+        "Zevia"
+      ],
+      "proven_ad_days": 6524,
+      "own_ads": 22,
+      "paid_for": true
+    },
+    {
+      "angle": "comparison",
+      "competitor_ads": 9,
+      "competitor_brands": [
+        "Culture Pop",
+        "Liquid Death",
+        "Spindrift",
+        "Zevia"
+      ],
+      "proven_competitor_ads": 4,
+      "proven_brands": [
+        "Liquid Death",
+        "Spindrift",
+        "Zevia"
+      ],
+      "proven_ad_days": 1032,
+      "own_ads": 1,
+      "paid_for": true
+    },
+    {
+      "angle": "new-product",
+      "competitor_ads": 23,
+      "competitor_brands": [
+        "Bloom",
+        "Culture Pop",
+        "Poppi",
+        "Spindrift",
+        "Zevia"
+      ],
+      "proven_competitor_ads": 10,
+      "proven_brands": [
+        "Poppi",
+        "Spindrift",
+        "Zevia"
+      ],
+      "proven_ad_days": 675,
+      "own_ads": 12,
+      "paid_for": true
+    },
+    {
+      "angle": "seasonal-gift",
+      "competitor_ads": 23,
+      "competitor_brands": [
+        "Culture Pop",
+        "Poppi",
+        "Spindrift"
+      ],
+      "proven_competitor_ads": 9,
+      "proven_brands": [
+        "Spindrift"
+      ],
+      "proven_ad_days": 612,
+      "own_ads": 14,
+      "paid_for": true
+    },
+    {
+      "angle": "sustainability",
+      "competitor_ads": 3,
+      "competitor_brands": [
+        "Liquid Death"
+      ],
+      "proven_competitor_ads": 2,
+      "proven_brands": [
+        "Liquid Death"
+      ],
+      "proven_ad_days": 291,
+      "own_ads": 0,
+      "paid_for": false
+    },
+    {
+      "angle": "identity-community",
+      "competitor_ads": 5,
+      "competitor_brands": [
+        "Culture Pop",
+        "Liquid Death",
+        "Poppi"
+      ],
+      "proven_competitor_ads": 2,
+      "proven_brands": [
+        "Liquid Death"
+      ],
+      "proven_ad_days": 271,
+      "own_ads": 4,
+      "paid_for": false
+    },
+    {
+      "angle": "authority-press",
+      "competitor_ads": 2,
+      "competitor_brands": [
+        "Zevia"
+      ],
+      "proven_competitor_ads": 2,
+      "proven_brands": [
+        "Zevia"
+      ],
+      "proven_ad_days": 250,
+      "own_ads": 0,
+      "paid_for": false
+    },
+    {
+      "angle": "creator-ugc",
+      "competitor_ads": 18,
+      "competitor_brands": [
+        "Liquid Death",
+        "Poppi",
+        "Spindrift",
+        "Zevia"
+      ],
+      "proven_competitor_ads": 2,
+      "proven_brands": [
+        "Liquid Death",
+        "Zevia"
+      ],
+      "proven_ad_days": 211,
+      "own_ads": 7,
+      "paid_for": true
+    },
+    {
+      "angle": "mood-lifestyle",
+      "competitor_ads": 5,
+      "competitor_brands": [
+        "Culture Pop",
+        "Poppi"
+      ],
+      "proven_competitor_ads": 2,
+      "proven_brands": [
+        "Poppi"
+      ],
+      "proven_ad_days": 186,
+      "own_ads": 2,
+      "paid_for": false
+    },
+    {
+      "angle": "deal-promo",
+      "competitor_ads": 8,
+      "competitor_brands": [
+        "Culture Pop",
+        "Liquid Death",
+        "Poppi"
+      ],
+      "proven_competitor_ads": 2,
+      "proven_brands": [
+        "Culture Pop",
+        "Liquid Death"
+      ],
+      "proven_ad_days": 173,
+      "own_ads": 2,
+      "paid_for": true
+    },
+    {
+      "angle": "urgency-scarcity",
+      "competitor_ads": 2,
+      "competitor_brands": [
+        "Spindrift",
+        "Zevia"
+      ],
+      "proven_competitor_ads": 1,
+      "proven_brands": [
+        "Spindrift"
+      ],
+      "proven_ad_days": 68,
+      "own_ads": 2,
+      "paid_for": false
+    },
+    {
+      "angle": "problem-pain",
+      "competitor_ads": 9,
+      "competitor_brands": [
+        "Health-Ade"
+      ],
+      "proven_competitor_ads": 0,
+      "proven_brands": [],
+      "proven_ad_days": 0,
+      "own_ads": 0,
+      "paid_for": false
+    },
+    {
+      "angle": "founder-story",
+      "competitor_ads": 1,
+      "competitor_brands": [
+        "Culture Pop"
+      ],
+      "proven_competitor_ads": 0,
+      "proven_brands": [],
+      "proven_ad_days": 0,
+      "own_ads": 0,
+      "paid_for": false
+    },
+    {
+      "angle": "convenience-speed",
+      "competitor_ads": 0,
+      "competitor_brands": [],
+      "proven_competitor_ads": 0,
+      "proven_brands": [],
+      "proven_ad_days": 0,
+      "own_ads": 3,
+      "paid_for": false
+    },
+    {
+      "angle": "trade-retail",
+      "competitor_ads": 0,
+      "competitor_brands": [],
+      "proven_competitor_ads": 0,
+      "proven_brands": [],
+      "proven_ad_days": 0,
+      "own_ads": 2,
+      "paid_for": false
+    },
+    {
+      "angle": "transformation",
+      "competitor_ads": 0,
+      "competitor_brands": [],
+      "proven_competitor_ads": 0,
+      "proven_brands": [],
+      "proven_ad_days": 0,
+      "own_ads": 1,
+      "paid_for": false
+    }
+  ],
+  "paid_for_angles": [
+    "health-ingredients",
+    "taste-sensory",
+    "comparison",
+    "new-product",
+    "seasonal-gift",
+    "creator-ugc",
+    "deal-promo"
+  ],
+  "competitors_pay_for_brand_does_not": [],
+  "angles_nobody_runs": [
+    "price-value",
+    "convenience-speed",
+    "social-proof",
+    "transformation",
+    "productivity-roi",
+    "risk-reversal",
+    "free-resource"
+  ],
+  "brand_claims_nobody_runs": [],
+  "top_ads": [
+    {
+      "rank": 1,
+      "brand": "Liquid Death",
+      "library": "meta",
+      "format": "video",
+      "days_running": 176,
+      "score_total": 65.9,
+      "mechanic": "pattern-interrupt",
+      "angles": "identity-community",
+      "url": "https://www.facebook.com/ads/library/?id=747620751766037"
+    },
+    {
+      "rank": 2,
+      "brand": "Poppi",
+      "library": "meta",
+      "format": "video",
+      "days_running": 213,
+      "score_total": 63.9,
+      "mechanic": "satisfying-macro",
+      "angles": "taste-sensory",
+      "url": "https://www.facebook.com/ads/library/?id=944090535055113"
+    },
+    {
+      "rank": 3,
+      "brand": "Liquid Death",
+      "library": "meta",
+      "format": "image",
+      "days_running": 203,
+      "score_total": 63.6,
+      "mechanic": "shock-stat",
+      "angles": "comparison; health-ingredients",
+      "url": "https://www.facebook.com/ads/library/?id=1288403139602929"
+    },
+    {
+      "rank": 4,
+      "brand": "Zevia",
+      "library": "meta",
+      "format": "image",
+      "days_running": 159,
+      "score_total": 63.3,
+      "mechanic": "provocative-question",
+      "angles": "health-ingredients; taste-sensory",
+      "url": "https://www.facebook.com/ads/library/?id=2181161475762850"
+    },
+    {
+      "rank": 5,
+      "brand": "Zevia",
+      "library": "meta",
+      "format": "image",
+      "days_running": 159,
+      "score_total": 63.3,
+      "mechanic": "provocative-question",
+      "angles": "health-ingredients; taste-sensory",
+      "url": "https://www.facebook.com/ads/library/?id=1019578200930374"
+    },
+    {
+      "rank": 6,
+      "brand": "Zevia",
+      "library": "meta",
+      "format": "image",
+      "days_running": 159,
+      "score_total": 63.3,
+      "mechanic": "provocative-question",
+      "angles": "health-ingredients; taste-sensory",
+      "url": "https://www.facebook.com/ads/library/?id=2085572572037158"
+    },
+    {
+      "rank": 10,
+      "brand": "Health-Ade",
+      "library": "meta",
+      "format": "image",
+      "days_running": 259,
+      "score_total": 62.1,
+      "mechanic": "",
+      "angles": "health-ingredients; taste-sensory",
+      "url": "https://www.facebook.com/ads/library/?id=1994821984439834"
+    },
+    {
+      "rank": 11,
+      "brand": "Spindrift",
+      "library": "meta",
+      "format": "image",
+      "days_running": 503,
+      "score_total": 62.0,
+      "mechanic": "",
+      "angles": "health-ingredients; comparison",
+      "url": "https://www.facebook.com/ads/library/?id=680286241701929"
+    },
+    {
+      "rank": 12,
+      "brand": "Spindrift",
+      "library": "meta",
+      "format": "image",
+      "days_running": 489,
+      "score_total": 62.0,
+      "mechanic": "",
+      "angles": "taste-sensory; health-ingredients",
+      "url": "https://www.facebook.com/ads/library/?id=24190870803932161"
+    },
+    {
+      "rank": 17,
+      "brand": "Liquid Death",
+      "library": "meta",
+      "format": "image",
+      "days_running": 179,
+      "score_total": 58.8,
+      "mechanic": "pattern-interrupt",
+      "angles": "sustainability",
+      "url": "https://www.facebook.com/ads/library/?id=26521200650892001"
+    },
+    {
+      "rank": 21,
+      "brand": "Health-Ade",
+      "library": "meta",
+      "format": "image",
+      "days_running": 259,
+      "score_total": 57.1,
+      "mechanic": "",
+      "angles": "health-ingredients; taste-sensory",
+      "url": "https://www.facebook.com/ads/library/?id=1429859162010189"
+    },
+    {
+      "rank": 22,
+      "brand": "Spindrift",
+      "library": "meta",
+      "format": "image",
+      "days_running": 503,
+      "score_total": 57.0,
+      "mechanic": "",
+      "angles": "health-ingredients; taste-sensory",
+      "url": "https://www.facebook.com/ads/library/?id=4223944944507206"
+    },
+    {
+      "rank": 29,
+      "brand": "Poppi",
+      "library": "meta",
+      "format": "video",
+      "days_running": 116,
+      "score_total": 49.0,
+      "mechanic": "satisfying-macro",
+      "angles": "taste-sensory",
+      "url": "https://www.facebook.com/ads/library/?id=1417829447160555"
+    },
+    {
+      "rank": 41,
+      "brand": "Poppi",
+      "library": "meta",
+      "format": "video",
+      "days_running": 116,
+      "score_total": 47.0,
+      "mechanic": "",
+      "angles": "mood-lifestyle",
+      "url": "https://www.facebook.com/ads/library/?id=1622748079402008"
+    },
+    {
+      "rank": 46,
+      "brand": "OLIPOP",
+      "library": "meta",
+      "format": "video",
+      "days_running": 63,
+      "score_total": 43.2,
+      "mechanic": "",
+      "angles": "deal-promo; new-product",
+      "url": "https://www.facebook.com/ads/library/?id=1707131557188511"
+    }
+  ]
+}

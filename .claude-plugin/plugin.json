@@ -1,0 +1,10 @@
+{
+  "name": "ad-audit",
+  "version": "1.0.0",
+  "description": "Run a competitor ad audit for any brand from its domain: find 5 to 8 competitors, read their ads in the free public ad libraries, score every ad on days running, format, hook, offer and CTA, find the angles competitors keep paying for and the gaps nobody covers, and write 5 ranked ad briefs. No account or API key needed.",
+  "author": { "name": "Hermoso", "email": "hello@hermoso.ai", "url": "https://hermoso.ai" },
+  "homepage": "https://github.com/hermoso-ai/ad-audit",
+  "repository": "https://github.com/hermoso-ai/ad-audit",
+  "license": "MIT",
+  "keywords": ["ad-audit", "competitor-ads", "ad-library", "meta-ad-library", "linkedin-ad-library", "advertising", "marketing", "agent-skills", "ad-briefs"]
+}

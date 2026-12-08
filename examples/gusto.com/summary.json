@@ -1,0 +1,784 @@
+{
+  "audit_date": "2026-12-08",
+  "ads": 415,
+  "brands": [
+    {
+      "brand": "Gusto",
+      "own": true,
+      "ads": 95,
+      "active": 72,
+      "with_dates": 72,
+      "median_days": 21.0,
+      "proven_60_plus": 5,
+      "long_runners_180_plus": 0,
+      "formats": {
+        "image": 53,
+        "video": 40,
+        "conversation": 2
+      },
+      "median_video_seconds": 30,
+      "top_angles": [
+        "identity-community",
+        "convenience-speed",
+        "productivity-roi"
+      ],
+      "most_reused_caption": "Small businesses make for big dreams.",
+      "most_reused_caption_ads": 8,
+      "launch_batches": [
+        {
+          "from": "2026-08-03",
+          "to": "2026-08-03",
+          "ads": 4
+        },
+        {
+          "from": "2026-10-20",
+          "to": "2026-10-21",
+          "ads": 11
+        },
+        {
+          "from": "2026-10-28",
+          "to": "2026-10-30",
+          "ads": 9
+        },
+        {
+          "from": "2026-11-03",
+          "to": "2026-11-04",
+          "ads": 5
+        },
+        {
+          "from": "2026-11-16",
+          "to": "2026-11-19",
+          "ads": 16
+        },
+        {
+          "from": "2026-11-24",
+          "to": "2026-11-25",
+          "ads": 14
+        },
+        {
+          "from": "2026-11-28",
+          "to": "2026-12-01",
+          "ads": 5
+        },
+        {
+          "from": "2026-12-02",
+          "to": "2026-12-04",
+          "ads": 5
+        }
+      ],
+      "best_ad_rank": 30
+    },
+    {
+      "brand": "Justworks",
+      "own": false,
+      "ads": 111,
+      "active": 87,
+      "with_dates": 87,
+      "median_days": 91,
+      "proven_60_plus": 79,
+      "long_runners_180_plus": 5,
+      "formats": {
+        "image": 90,
+        "video": 20,
+        "carousel": 1
+      },
+      "median_video_seconds": 15,
+      "top_angles": [
+        "convenience-speed",
+        "free-resource",
+        "identity-community"
+      ],
+      "most_reused_caption": "Focus on what matters.",
+      "most_reused_caption_ads": 34,
+      "launch_batches": [
+        {
+          "from": "2026-06-10",
+          "to": "2026-06-11",
+          "ads": 5
+        },
+        {
+          "from": "2026-06-22",
+          "to": "2026-06-24",
+          "ads": 4
+        },
+        {
+          "from": "2026-07-07",
+          "to": "2026-07-07",
+          "ads": 4
+        },
+        {
+          "from": "2026-08-19",
+          "to": "2026-08-19",
+          "ads": 3
+        },
+        {
+          "from": "2026-09-08",
+          "to": "2026-09-09",
+          "ads": 58
+        },
+        {
+          "from": "2026-11-24",
+          "to": "2026-11-24",
+          "ads": 6
+        }
+      ],
+      "best_ad_rank": 6
+    },
+    {
+      "brand": "Rippling",
+      "own": false,
+      "ads": 52,
+      "active": 29,
+      "with_dates": 32,
+      "median_days": 77.5,
+      "proven_60_plus": 22,
+      "long_runners_180_plus": 6,
+      "formats": {
+        "conversation": 20,
+        "image": 19,
+        "video": 13
+      },
+      "median_video_seconds": 29,
+      "top_angles": [
+        "deal-promo",
+        "convenience-speed",
+        "productivity-roi"
+      ],
+      "most_reused_caption": "Hi %FIRSTNAME%!",
+      "most_reused_caption_ads": 5,
+      "launch_batches": [
+        {
+          "from": "2026-05-11",
+          "to": "2026-05-12",
+          "ads": 4
+        },
+        {
+          "from": "2026-09-01",
+          "to": "2026-09-02",
+          "ads": 4
+        },
+        {
+          "from": "2026-09-28",
+          "to": "2026-09-30",
+          "ads": 3
+        },
+        {
+          "from": "2026-10-09",
+          "to": "2026-10-09",
+          "ads": 3
+        },
+        {
+          "from": "2026-10-29",
+          "to": "2026-10-30",
+          "ads": 3
+        },
+        {
+          "from": "2026-11-03",
+          "to": "2026-11-06",
+          "ads": 4
+        }
+      ],
+      "best_ad_rank": 1
+    },
+    {
+      "brand": "ADP",
+      "own": false,
+      "ads": 64,
+      "active": 37,
+      "with_dates": 64,
+      "median_days": 25.5,
+      "proven_60_plus": 17,
+      "long_runners_180_plus": 0,
+      "formats": {
+        "video": 42,
+        "image": 22
+      },
+      "median_video_seconds": 15,
+      "top_angles": [
+        "identity-community",
+        "convenience-speed",
+        "transformation"
+      ],
+      "most_reused_caption": "We handle the business of your small business, so you can focus on your business.",
+      "most_reused_caption_ads": 7,
+      "launch_batches": [
+        {
+          "from": "2026-06-09",
+          "to": "2026-06-11",
+          "ads": 12
+        },
+        {
+          "from": "2026-07-01",
+          "to": "2026-07-01",
+          "ads": 6
+        },
+        {
+          "from": "2026-07-09",
+          "to": "2026-07-09",
+          "ads": 5
+        },
+        {
+          "from": "2026-11-03",
+          "to": "2026-11-04",
+          "ads": 12
+        },
+        {
+          "from": "2026-11-09",
+          "to": "2026-11-09",
+          "ads": 3
+        },
+        {
+          "from": "2026-11-16",
+          "to": "2026-11-16",
+          "ads": 14
+        }
+      ],
+      "best_ad_rank": 19
+    },
+    {
+      "brand": "Paychex",
+      "own": false,
+      "ads": 86,
+      "active": 75,
+      "with_dates": 86,
+      "median_days": 22.0,
+      "proven_60_plus": 20,
+      "long_runners_180_plus": 3,
+      "formats": {
+        "image": 58,
+        "video": 27,
+        "carousel": 1
+      },
+      "median_video_seconds": 15,
+      "top_angles": [
+        "authority-press",
+        "convenience-speed",
+        "new-product"
+      ],
+      "most_reused_caption": "One who flagged overtime before Friday and never missed a tax deadline.",
+      "most_reused_caption_ads": 6,
+      "launch_batches": [
+        {
+          "from": "2020-10-05",
+          "to": "2020-10-05",
+          "ads": 4
+        },
+        {
+          "from": "2026-02-24",
+          "to": "2026-02-24",
+          "ads": 6
+        },
+        {
+          "from": "2026-09-03",
+          "to": "2026-09-04",
+          "ads": 3
+        },
+        {
+          "from": "2026-10-04",
+          "to": "2026-10-05",
+          "ads": 6
+        },
+        {
+          "from": "2026-11-01",
+          "to": "2026-11-01",
+          "ads": 4
+        },
+        {
+          "from": "2026-11-16",
+          "to": "2026-11-17",
+          "ads": 51
+        },
+        {
+          "from": "2026-11-30",
+          "to": "2026-12-01",
+          "ads": 8
+        }
+      ],
+      "best_ad_rank": 4
+    },
+    {
+      "brand": "QuickBooks",
+      "own": false,
+      "ads": 7,
+      "active": 7,
+      "with_dates": 7,
+      "median_days": 21,
+      "proven_60_plus": 1,
+      "long_runners_180_plus": 0,
+      "formats": {
+        "video": 4,
+        "image": 3
+      },
+      "median_video_seconds": 15.0,
+      "top_angles": [
+        "convenience-speed",
+        "social-proof",
+        "deal-promo"
+      ],
+      "most_reused_caption": "Intuit Enterprise Suite is an AI-powered platform that unifies your financial, payroll, HR, and cash flow tools in one place.",
+      "most_reused_caption_ads": 2,
+      "launch_batches": [],
+      "best_ad_rank": 125
+    }
+  ],
+  "angles": [
+    {
+      "angle": "convenience-speed",
+      "competitor_ads": 113,
+      "competitor_brands": [
+        "ADP",
+        "Justworks",
+        "Paychex",
+        "QuickBooks",
+        "Rippling"
+      ],
+      "proven_competitor_ads": 79,
+      "proven_brands": [
+        "ADP",
+        "Justworks",
+        "Paychex",
+        "QuickBooks",
+        "Rippling"
+      ],
+      "proven_ad_days": 8854,
+      "own_ads": 17,
+      "paid_for": true
+    },
+    {
+      "angle": "free-resource",
+      "competitor_ads": 26,
+      "competitor_brands": [
+        "Justworks",
+        "Paychex"
+      ],
+      "proven_competitor_ads": 26,
+      "proven_brands": [
+        "Justworks",
+        "Paychex"
+      ],
+      "proven_ad_days": 2322,
+      "own_ads": 0,
+      "paid_for": true
+    },
+    {
+      "angle": "identity-community",
+      "competitor_ads": 44,
+      "competitor_brands": [
+        "ADP",
+        "Justworks",
+        "Paychex",
+        "Rippling"
+      ],
+      "proven_competitor_ads": 18,
+      "proven_brands": [
+        "ADP",
+        "Justworks",
+        "Paychex",
+        "Rippling"
+      ],
+      "proven_ad_days": 2053,
+      "own_ads": 19,
+      "paid_for": true
+    },
+    {
+      "angle": "deal-promo",
+      "competitor_ads": 25,
+      "competitor_brands": [
+        "QuickBooks",
+        "Rippling"
+      ],
+      "proven_competitor_ads": 5,
+      "proven_brands": [
+        "Rippling"
+      ],
+      "proven_ad_days": 877,
+      "own_ads": 0,
+      "paid_for": true
+    },
+    {
+      "angle": "problem-pain",
+      "competitor_ads": 13,
+      "competitor_brands": [
+        "ADP",
+        "Paychex",
+        "Rippling"
+      ],
+      "proven_competitor_ads": 6,
+      "proven_brands": [
+        "Paychex",
+        "Rippling"
+      ],
+      "proven_ad_days": 856,
+      "own_ads": 10,
+      "paid_for": true
+    },
+    {
+      "angle": "productivity-roi",
+      "competitor_ads": 13,
+      "competitor_brands": [
+        "ADP",
+        "Justworks",
+        "Paychex",
+        "Rippling"
+      ],
+      "proven_competitor_ads": 9,
+      "proven_brands": [
+        "ADP",
+        "Paychex",
+        "Rippling"
+      ],
+      "proven_ad_days": 748,
+      "own_ads": 17,
+      "paid_for": true
+    },
+    {
+      "angle": "new-product",
+      "competitor_ads": 17,
+      "competitor_brands": [
+        "ADP",
+        "Paychex",
+        "Rippling"
+      ],
+      "proven_competitor_ads": 6,
+      "proven_brands": [
+        "Paychex",
+        "Rippling"
+      ],
+      "proven_ad_days": 477,
+      "own_ads": 9,
+      "paid_for": true
+    },
+    {
+      "angle": "seasonal-gift",
+      "competitor_ads": 9,
+      "competitor_brands": [
+        "Paychex",
+        "Rippling"
+      ],
+      "proven_competitor_ads": 3,
+      "proven_brands": [
+        "Rippling"
+      ],
+      "proven_ad_days": 301,
+      "own_ads": 0,
+      "paid_for": true
+    },
+    {
+      "angle": "partner-referral",
+      "competitor_ads": 3,
+      "competitor_brands": [
+        "ADP"
+      ],
+      "proven_competitor_ads": 3,
+      "proven_brands": [
+        "ADP"
+      ],
+      "proven_ad_days": 267,
+      "own_ads": 0,
+      "paid_for": true
+    },
+    {
+      "angle": "comparison",
+      "competitor_ads": 2,
+      "competitor_brands": [
+        "Rippling"
+      ],
+      "proven_competitor_ads": 1,
+      "proven_brands": [
+        "Rippling"
+      ],
+      "proven_ad_days": 210,
+      "own_ads": 2,
+      "paid_for": false
+    },
+    {
+      "angle": "transformation",
+      "competitor_ads": 21,
+      "competitor_brands": [
+        "ADP",
+        "Justworks",
+        "Paychex",
+        "Rippling"
+      ],
+      "proven_competitor_ads": 1,
+      "proven_brands": [
+        "Rippling"
+      ],
+      "proven_ad_days": 126,
+      "own_ads": 15,
+      "paid_for": false
+    },
+    {
+      "angle": "social-proof",
+      "competitor_ads": 5,
+      "competitor_brands": [
+        "Justworks",
+        "Paychex",
+        "QuickBooks"
+      ],
+      "proven_competitor_ads": 1,
+      "proven_brands": [
+        "QuickBooks"
+      ],
+      "proven_ad_days": 61,
+      "own_ads": 4,
+      "paid_for": false
+    },
+    {
+      "angle": "authority-press",
+      "competitor_ads": 29,
+      "competitor_brands": [
+        "Justworks",
+        "Paychex"
+      ],
+      "proven_competitor_ads": 0,
+      "proven_brands": [],
+      "proven_ad_days": 0,
+      "own_ads": 1,
+      "paid_for": false
+    },
+    {
+      "angle": "creator-ugc",
+      "competitor_ads": 7,
+      "competitor_brands": [
+        "Justworks",
+        "QuickBooks",
+        "Rippling"
+      ],
+      "proven_competitor_ads": 0,
+      "proven_brands": [],
+      "proven_ad_days": 0,
+      "own_ads": 3,
+      "paid_for": false
+    },
+    {
+      "angle": "price-value",
+      "competitor_ads": 2,
+      "competitor_brands": [
+        "ADP",
+        "Paychex"
+      ],
+      "proven_competitor_ads": 0,
+      "proven_brands": [],
+      "proven_ad_days": 0,
+      "own_ads": 2,
+      "paid_for": false
+    },
+    {
+      "angle": "urgency-scarcity",
+      "competitor_ads": 1,
+      "competitor_brands": [
+        "QuickBooks"
+      ],
+      "proven_competitor_ads": 0,
+      "proven_brands": [],
+      "proven_ad_days": 0,
+      "own_ads": 2,
+      "paid_for": false
+    },
+    {
+      "angle": "health-ingredients",
+      "competitor_ads": 0,
+      "competitor_brands": [],
+      "proven_competitor_ads": 0,
+      "proven_brands": [],
+      "proven_ad_days": 0,
+      "own_ads": 1,
+      "paid_for": false
+    }
+  ],
+  "paid_for_angles": [
+    "convenience-speed",
+    "free-resource",
+    "identity-community",
+    "deal-promo",
+    "problem-pain",
+    "productivity-roi",
+    "new-product",
+    "seasonal-gift",
+    "partner-referral"
+  ],
+  "competitors_pay_for_brand_does_not": [
+    "free-resource",
+    "deal-promo",
+    "seasonal-gift",
+    "partner-referral"
+  ],
+  "angles_nobody_runs": [
+    "health-ingredients",
+    "taste-sensory",
+    "sustainability",
+    "risk-reversal",
+    "founder-story"
+  ],
+  "brand_claims_nobody_runs": [
+    "risk-reversal"
+  ],
+  "top_ads": [
+    {
+      "rank": 1,
+      "brand": "Rippling",
+      "library": "meta",
+      "format": "image",
+      "days_running": 211,
+      "score_total": 72.8,
+      "mechanic": "",
+      "angles": "problem-pain; deal-promo",
+      "url": "https://www.facebook.com/ads/library/?id=1775528766742693"
+    },
+    {
+      "rank": 2,
+      "brand": "Rippling",
+      "library": "meta",
+      "format": "image",
+      "days_running": 183,
+      "score_total": 72.1,
+      "mechanic": "",
+      "angles": "problem-pain; deal-promo",
+      "url": "https://www.facebook.com/ads/library/?id=1665972681110585"
+    },
+    {
+      "rank": 3,
+      "brand": "Rippling",
+      "library": "meta",
+      "format": "image",
+      "days_running": 210,
+      "score_total": 66.8,
+      "mechanic": "",
+      "angles": "convenience-speed",
+      "url": "https://www.facebook.com/ads/library/?id=1720893886008268"
+    },
+    {
+      "rank": 6,
+      "brand": "Justworks",
+      "library": "meta",
+      "format": "image",
+      "days_running": 180,
+      "score_total": 63.0,
+      "mechanic": "",
+      "angles": "convenience-speed",
+      "url": "https://www.facebook.com/ads/library/?id=2082964572636047"
+    },
+    {
+      "rank": 9,
+      "brand": "Justworks",
+      "library": "meta",
+      "format": "image",
+      "days_running": 181,
+      "score_total": 62.0,
+      "mechanic": "",
+      "angles": "convenience-speed",
+      "url": "https://www.facebook.com/ads/library/?id=1546729093630751"
+    },
+    {
+      "rank": 10,
+      "brand": "Justworks",
+      "library": "meta",
+      "format": "image",
+      "days_running": 181,
+      "score_total": 62.0,
+      "mechanic": "",
+      "angles": "convenience-speed",
+      "url": "https://www.facebook.com/ads/library/?id=1298618142487551"
+    },
+    {
+      "rank": 19,
+      "brand": "ADP",
+      "library": "meta",
+      "format": "video",
+      "days_running": 137,
+      "score_total": 59.6,
+      "mechanic": "pattern-interrupt",
+      "angles": "identity-community",
+      "url": "https://www.facebook.com/ads/library/?id=2347474552382199"
+    },
+    {
+      "rank": 26,
+      "brand": "ADP",
+      "library": "meta",
+      "format": "video",
+      "days_running": 124,
+      "score_total": 56.8,
+      "mechanic": "pattern-interrupt",
+      "angles": "identity-community",
+      "url": "https://www.facebook.com/ads/library/?id=27118502854511630"
+    },
+    {
+      "rank": 29,
+      "brand": "ADP",
+      "library": "meta",
+      "format": "video",
+      "days_running": 123,
+      "score_total": 54.5,
+      "mechanic": "pattern-interrupt",
+      "angles": "identity-community",
+      "url": "https://www.facebook.com/ads/library/?id=1224685730722613"
+    },
+    {
+      "rank": 30,
+      "brand": "Gusto",
+      "library": "meta",
+      "format": "image",
+      "days_running": 127,
+      "score_total": 54.2,
+      "mechanic": "",
+      "angles": "convenience-speed",
+      "url": "https://www.facebook.com/ads/library/?id=4293191854327013"
+    },
+    {
+      "rank": 37,
+      "brand": "Gusto",
+      "library": "meta",
+      "format": "image",
+      "days_running": 127,
+      "score_total": 51.2,
+      "mechanic": "",
+      "angles": "convenience-speed; problem-pain",
+      "url": "https://www.facebook.com/ads/library/?id=823086834128925"
+    },
+    {
+      "rank": 38,
+      "brand": "Gusto",
+      "library": "meta",
+      "format": "image",
+      "days_running": 127,
+      "score_total": 51.2,
+      "mechanic": "",
+      "angles": "convenience-speed; comparison",
+      "url": "https://www.facebook.com/ads/library/?id=1061550113033497"
+    },
+    {
+      "rank": 43,
+      "brand": "Paychex",
+      "library": "meta",
+      "format": "video",
+      "days_running": 94,
+      "score_total": 48.7,
+      "mechanic": "shock-stat",
+      "angles": "problem-pain",
+      "url": "https://www.facebook.com/ads/library/?id=1245784377072175"
+    },
+    {
+      "rank": 44,
+      "brand": "Paychex",
+      "library": "meta",
+      "format": "video",
+      "days_running": 94,
+      "score_total": 48.1,
+      "mechanic": "shock-stat",
+      "angles": "problem-pain",
+      "url": "https://www.facebook.com/ads/library/?id=2099075077611088"
+    },
+    {
+      "rank": 81,
+      "brand": "Paychex",
+      "library": "meta",
+      "format": "image",
+      "days_running": 65,
+      "score_total": 42.4,
+      "mechanic": "",
+      "angles": "free-resource",
+      "url": "https://www.facebook.com/ads/library/?id=1379946227242511"
+    }
+  ]
+}

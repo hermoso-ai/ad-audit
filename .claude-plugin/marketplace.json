@@ -1,0 +1,12 @@
+{
+  "name": "ad-audit",
+  "owner": { "name": "Hermoso", "email": "hello@hermoso.ai", "url": "https://hermoso.ai" },
+  "metadata": { "description": "A keyless competitor ad audit for AI agents: public ad libraries in, five ranked ad briefs out." },
+  "plugins": [
+    {
+      "name": "ad-audit",
+      "source": "./",
+      "description": "Run an ad audit for example.com: competitors' longest-running ads from the free public ad libraries, scored and turned into five ranked briefs. No account or API key needed."
+    }
+  ]
+}
